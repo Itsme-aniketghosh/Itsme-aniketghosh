@@ -13,7 +13,7 @@
 <a href="https://www.linkedin.com/in/aniketghosh-/"><img src="https://img.shields.io/badge/LinkedIn-00AAFF?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:ghosh.anik@northeastern.edu"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
-**Resume:** [ML / AI Engineering](https://itsme-aniketghosh.github.io/resume-ai.pdf) · [AI Safety / Research](https://itsme-aniketghosh.github.io/resume-safety.pdf)
+**Resume:** [ML Engineer](https://itsme-aniketghosh.github.io/resume.pdf) · [AI Engineer](https://itsme-aniketghosh.github.io/resume-ai.pdf) · [Research / AI Safety](https://itsme-aniketghosh.github.io/resume-safety.pdf)
 
 </div>
 
