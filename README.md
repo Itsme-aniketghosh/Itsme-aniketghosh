@@ -54,7 +54,7 @@ Long term, I want to work on medical AI that is interpretable by design.
 | 🧠 | [**Function Vectors as a Model-Diffing Tool**](https://www.lesswrong.com/posts/6iPEuEnguEtmtaqyJ/function-vectors-as-a-model-diffing-tool-17-heads-repair-a): 17 attention heads repair a misaligned LoRA fine-tune (safe answers 3/36 → 27/36) | LessWrong |
 | 📉 | [**Linear Probes Tell You Where Quantization Will Hurt**](https://www.lesswrong.com/posts/oJJyYDgPD95jEfvQx/linear-probes-tell-you-where-quantization-will-hurt): probe-guided mixed precision keeps 99–100% accuracy at 5-bit average | LessWrong |
 | 🛡️ | [**Lightweight Hybrid DNN-GNN for Network Intrusion Detection**](https://ieeexplore.ieee.org/document/11518522/): 99.64% on CIC-IDS-2017 with 1,250× fewer params than Transformer baselines | IEEE · patent filed |
-| 🚦 | **Intelligent Traffic Sign Detection System**: YOLOv8 + custom CNN filter for cluttered Indian roads (first author) | Springer AISC 2024 · in press |
+| 🚦 | **[Improving Traffic Sign Detection Accuracy in Indian Driving Conditions](https://doi.org/10.1007/978-981-92-2638-2_36)**: YOLOv8 + custom CNN filter for cluttered Indian roads (first author) | Springer, AISC 2024 · published Oct 2026 |
 
 ### 🚀 Featured Projects
 
