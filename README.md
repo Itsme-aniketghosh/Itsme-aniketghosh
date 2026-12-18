@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F59E0B,50:00FF88,100:00AAFF&height=200&section=header&text=Aniket%20Ghosh&fontSize=50&fontColor=FAFAFA&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20Engineer%20%7C%20AI%20Safety%20%26%20Interpretability%20Researcher&descAlignY=58&descSize=18" alt="Aniket Ghosh, AI/ML Engineer and AI Safety and Interpretability Researcher"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F59E0B,50:00FF88,100:00AAFF&height=200&section=header&text=Aniket%20Ghosh&fontSize=50&fontColor=FAFAFA&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20Engineer%20%7C%20AI%20Safety%20and%20Interpretability%20Researcher&descAlignY=58&descSize=18" alt="Aniket Ghosh, AI/ML Engineer and AI Safety and Interpretability Researcher"/>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=00FF88&center=true&vCenter=true&width=680&lines=First+author%2C+Token+Tells+(arXiv);Ex-Sole+ML+Engineer+%40+Varosync;Trained+7-8B+models+from+scratch;ML+where+being+wrong+has+consequences" alt="First author of Token Tells on arXiv; ex-sole ML engineer at Varosync; trained 7-8B models from scratch"/></a>
 
