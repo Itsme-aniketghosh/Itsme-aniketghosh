@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F59E0B,50:00FF88,100:00AAFF&height=200&section=header&text=Aniket%20Ghosh&fontSize=50&fontColor=FAFAFA&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20Engineer%20%7C%20MS%20AI%20%40%20Northeastern&descAlignY=58&descSize=18"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F59E0B,50:00FF88,100:00AAFF&height=200&section=header&text=Aniket%20Ghosh&fontSize=50&fontColor=FAFAFA&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20Engineer%20%7C%20AI%20Safety%20%26%20Interpretability%20Researcher&descAlignY=58&descSize=18" alt="Aniket Ghosh, AI/ML Engineer and AI Safety and Interpretability Researcher"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=00FF88&center=true&vCenter=true&width=680&lines=Interpretability+Research+Mentee+%40+SPAR;Ex-Sole+ML+Engineer+%40+Varosync;Mechanistic+Interpretability+%2B+AI+Safety;ML+where+being+wrong+has+consequences" alt="Typing SVG"/></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=00FF88&center=true&vCenter=true&width=680&lines=First+author%2C+Token+Tells+(arXiv);Ex-Sole+ML+Engineer+%40+Varosync;Trained+7-8B+models+from+scratch;ML+where+being+wrong+has+consequences" alt="First author of Token Tells on arXiv; ex-sole ML engineer at Varosync; trained 7-8B models from scratch"/></a>
 
 <br><br>
 
@@ -13,27 +13,34 @@
 <a href="https://www.linkedin.com/in/aniketghosh-/"><img src="https://img.shields.io/badge/LinkedIn-00AAFF?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:ghosh.anik@northeastern.edu"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
+**Resume:** [ML / AI Engineering](https://itsme-aniketghosh.github.io/resume-ai.pdf) · [AI Safety / Research](https://itsme-aniketghosh.github.io/resume-safety.pdf)
+
 </div>
 
 ---
 
 ### 👋 About Me
 
+**AI/ML engineer and AI safety / interpretability researcher in Boston. MS in Artificial Intelligence at Northeastern (4.0 GPA, May 2027). Open to full-time ML Engineer, AI Engineer and Research Engineer roles anywhere from April 2027** (willing to relocate; F-1, STEM OPT eligible).
+
 Hey, I'm Aniket. I build ML systems for problems where being wrong has consequences.
 
-I'm doing my **MS in Artificial Intelligence** at **Northeastern University** (Khoury College, 4.0 GPA). This fall I'm an **interpretability research mentee at SPAR**, building ground-truth probes for language models, and a **TA for CS 5800 Algorithms**. Over the summer I was the **sole ML engineer at Varosync**, a drug-development startup, where I built a biomedical knowledge graph over millions of molecules and trained 7–8B molecular embedding models on an 800M-molecule corpus.
+- 📄 **First author of [Token Tells](https://arxiv.org/abs/2611.36832)** (arXiv 2611.36832), from my interpretability project at **SPAR**, mentored by Mohamed Amine Merzouk (Mila & McGill) and Adam Oberman (McGill, Mila, LawZero)
+- 🏗️ **Sole ML engineer at Varosync** (summer 2026): trained 7–8B parameter molecular embedding models from scratch on an 800M-molecule corpus across a multi-GPU Nebius cluster, built the biomedical knowledge graph and retrieval stack, and shipped a modified version of my probe-guided quantization method into production
+- 🥉 **Meridian**: led a 6-person team to 3rd place at Northeastern's MLOps Innovation Expo with a deployed multi-agent LLM system
+- ✍️ **Four LessWrong posts** on probes, model diffing, reward hacking and quantization
 
 Long term, I want to work on medical AI that is interpretable by design.
 
 ### 🔬 Right Now
 
-- 🧪 **SPAR** · *A Diagnostic Panel of Ground-Truth Probes for Language Models*, mentored by Mohamed Amine Merzouk (Mila & McGill) and Adam Oberman (McGill, Mila, LawZero)
-- 👨‍🏫 **TA, CS 5800 Algorithms** with Prof. Luowen Qian (my second Khoury TA role, after graduate NLP with Prof. Amir Tahmasebi)
-- 🔍 **Open to roles starting April 2027**: full-time ML/AI engineering, AI research, and co-ops (F-1, STEM OPT eligible)
+- 🌱 **Better Futures Fellowship**, AI Safety Collab (European Network for AI Safety), Jan–Mar 2027 (incoming): a project built on Forethought's Better Futures research
+- 👨‍🏫 **TA, CS 5800 Algorithms** with Prof. Luowen Qian (my second Khoury TA role, after graduate NLP with Prof. Amir Tahmasebi; 220 students over three terms)
+- 🔍 **Open to full-time roles starting April 2027, anywhere**: ML Engineer, AI Engineer, Research Engineer (interpretability, evals, AI safety)
 
 ### 🎯 Focus Areas
 
-`Mechanistic Interpretability`  `AI Safety`  `Healthcare & Drug-Discovery AI`  `Knowledge Graphs`  `Multi-Agent Systems`  `LLM Deployment`
+`Mechanistic Interpretability`  `AI Safety`  `LLM Evaluations`  `Distributed Training`  `Quantization`  `Knowledge Graphs & Retrieval`  `MLOps`  `Healthcare & Drug-Discovery AI`  `Multi-Agent Systems`
 
 ---
 
@@ -41,6 +48,9 @@ Long term, I want to work on medical AI that is interpretable by design.
 
 | | Work | Venue |
 |---|---|---|
+| 🔎 | [**Token Tells: Prompt Tokens That Copy a Steering Vector Need Its Direction**](https://arxiv.org/abs/2611.36832): a steered behavior passes to unmodified models through a few prompt tokens, across model families and partly into Qwen2.5-72B; the same tokens name a true trigger in 8 of 12 backdoored models | arXiv · first author |
+| 🎭 | [**Truth Probes Follow the Persona, but the Answer Doesn't Use Them**](https://www.lesswrong.com/posts/rzdZSGcinM4DEMaKG/truth-probes-follow-the-persona-but-the-answer-doesn-t-go-1) | LessWrong |
+| 🍯 | [**Better Honeypots, Fewer Tries: Training an Optimizer to Make PPO Cheat**](https://www.lesswrong.com/posts/QDh99yfGc2WvyotcR/better-honeypots-fewer-tries-training-an-optimizer-to-make-2): finds reward-hacking levels in a median of 6 PPO runs (CMA-ES 17, GP-BO 46) | LessWrong |
 | 🧠 | [**Function Vectors as a Model-Diffing Tool**](https://www.lesswrong.com/posts/6iPEuEnguEtmtaqyJ/function-vectors-as-a-model-diffing-tool-17-heads-repair-a): 17 attention heads repair a misaligned LoRA fine-tune (safe answers 3/36 → 27/36) | LessWrong |
 | 📉 | [**Linear Probes Tell You Where Quantization Will Hurt**](https://www.lesswrong.com/posts/oJJyYDgPD95jEfvQx/linear-probes-tell-you-where-quantization-will-hurt): probe-guided mixed precision keeps 99–100% accuracy at 5-bit average | LessWrong |
 | 🛡️ | [**Lightweight Hybrid DNN-GNN for Network Intrusion Detection**](https://ieeexplore.ieee.org/document/11518522/): 99.64% on CIC-IDS-2017 with 1,250× fewer params than Transformer baselines | IEEE · patent filed |
